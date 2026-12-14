@@ -492,27 +492,34 @@ h4 {
   position: relative;
 }
 
+.profile-photo {
+  margin: -1.6rem -1.6rem 1.3rem;
+  position: relative;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.profile-photo::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 34%;
+  background: linear-gradient(to top, var(--dark), rgba(11, 15, 20, 0));
+  pointer-events: none;
+}
+
 .profile-top {
   display: flex;
   align-items: center;
   gap: 0.9rem;
   padding-bottom: 1.25rem;
   border-bottom: 1px solid var(--dark-line);
-}
-
-.monogram {
-  display: grid;
-  place-items: center;
-  width: 62px;
-  height: 62px;
-  border-radius: 50%;
-  background: conic-gradient(from 210deg, #6366f1, #0f766e, #f59e0b, #6366f1);
-  color: #fff;
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  flex: none;
 }
 
 .profile-top strong {
@@ -574,6 +581,23 @@ h4 {
 .profile-links a:hover {
   border-color: rgba(255, 255, 255, 0.5);
   color: #fff;
+}
+
+/* Portrait card */
+
+.portrait-frame {
+  margin: 0 0 1.25rem;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 15%;
 }
 
 /* ---------- Bands ---------- */
