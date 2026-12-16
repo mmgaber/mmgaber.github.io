@@ -57,6 +57,37 @@ a {
   text-decoration: none;
 }
 
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transform: translateY(-200%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.band a:focus-visible,
+.profile-panel a:focus-visible,
+.site-footer a:focus-visible {
+  outline-color: #a5b4fc;
+}
+
 p {
   margin: 0 0 1rem;
 }
@@ -145,6 +176,10 @@ h4 {
 
 .section--tight {
   padding: clamp(2.5rem, 5vw, 4rem) 0;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
 }
 
 .section--surface {
@@ -865,6 +900,32 @@ h4 {
 
 .breadcrumb span {
   color: var(--line-strong);
+}
+
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.75rem;
+}
+
+.jump-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.jump-links a:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
 }
 
 /* ---------- Prose ---------- */
