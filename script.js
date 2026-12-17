@@ -172,6 +172,71 @@
     });
   });
 
+  /* Rolling news ticker: slide one item up at a time and loop */
+  var ticker = document.querySelector("[data-news-ticker]");
+  if (ticker && !reduceMotion) {
+    var newsBox = ticker.closest(".news");
+    var viewport = ticker.parentElement;
+    var originals = Array.prototype.slice.call(ticker.children);
+
+    if (newsBox && originals.length) {
+      /* Duplicate the items once so the loop is seamless */
+      originals.forEach(function (item) {
+        var clone = item.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        ticker.appendChild(clone);
+      });
+
+      var items = Array.prototype.slice.call(ticker.children);
+      var active = 0;
+      var paused = false;
+      var sliding = false;
+
+      newsBox.classList.add("is-ticking");
+      items[0].classList.add("is-active");
+
+      function advance() {
+        if (paused || sliding || document.hidden) return;
+        sliding = true;
+
+        var prev = items[active];
+        active = (active + 1) % items.length;
+        var next = items[active];
+
+        prev.classList.remove("is-active");
+        prev.classList.add("is-leaving");
+        next.classList.remove("is-leaving");
+        next.classList.add("is-active");
+
+        /* Move the old item back below the window once it is out of view */
+        window.setTimeout(function () {
+          sliding = false;
+          prev.classList.add("is-resetting");
+          prev.classList.remove("is-leaving");
+          void prev.offsetHeight;
+          prev.classList.remove("is-resetting");
+        }, 750);
+      }
+
+      window.setInterval(advance, 6000);
+
+      if (viewport) {
+        viewport.addEventListener("mouseenter", function () {
+          paused = true;
+        });
+        viewport.addEventListener("mouseleave", function () {
+          paused = false;
+        });
+        viewport.addEventListener("focusin", function () {
+          paused = true;
+        });
+        viewport.addEventListener("focusout", function () {
+          paused = false;
+        });
+      }
+    }
+  }
+
   /* Footer year */
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
