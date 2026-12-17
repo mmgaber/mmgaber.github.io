@@ -1,0 +1,20 @@
+diff --git a/research.html b/research.html
+index 0a1cda1..c98d5ec 100644
+--- a/research.html
++++ b/research.html
+@@ -166,6 +166,15 @@
+           </div>
+ 
+           <div class="grid grid--2">
++            <article class="card card--plain reveal">
++              <div class="chips" style="margin-bottom: 0.9rem">
++                <span class="tag">ARC Discovery</span>
++                <span class="tag tag--green">A$1,096,431</span>
++                <span class="tag tag--amber">2027–2030</span>
++              </div>
++              <h3>Neuro-Agentic Reasoning for Human Risk Perception to Advance Road Safety</h3>
++              <p>Queensland University of Technology. Role: partner investigator.</p>
++            </article>
+             <article class="card card--plain reveal">
+               <div class="chips" style="margin-bottom: 0.9rem">
+                 <span class="tag">Innovate UK</span>
