@@ -1,0 +1,306 @@
+diff --git a/about.html b/about.html
+index bddb670..73177cf 100644
+--- a/about.html
++++ b/about.html
+@@ -31,7 +31,7 @@
+     />
+     <link rel="stylesheet" href="styles.css" />
+   </head>
+-  <body>
++  <body id="top">
+     <a class="skip-link" href="#main-content">Skip to content</a>
+     <header class="site-header">
+       <div class="container header-inner">
+@@ -344,6 +344,7 @@
+           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
+           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
+           <span>Last updated: December 2026</span>
++          <a class="back-to-top" href="#top">Back to top &uarr;</a>
+         </div>
+       </div>
+     </footer>
+diff --git a/awards.html b/awards.html
+index cf6c330..ce2d862 100644
+--- a/awards.html
++++ b/awards.html
+@@ -31,7 +31,7 @@
+     />
+     <link rel="stylesheet" href="styles.css" />
+   </head>
+-  <body>
++  <body id="top">
+     <a class="skip-link" href="#main-content">Skip to content</a>
+     <header class="site-header">
+       <div class="container header-inner">
+@@ -290,6 +290,7 @@
+           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
+           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
+           <span>Last updated: December 2026</span>
++          <a class="back-to-top" href="#top">Back to top &uarr;</a>
+         </div>
+       </div>
+     </footer>
+diff --git a/contact.html b/contact.html
+index 81edf9a..6f0971a 100644
+--- a/contact.html
++++ b/contact.html
+@@ -31,7 +31,7 @@
+     />
+     <link rel="stylesheet" href="styles.css" />
+   </head>
+-  <body>
++  <body id="top">
+     <a class="skip-link" href="#main-content">Skip to content</a>
+     <header class="site-header">
+       <div class="container header-inner">
+@@ -76,16 +76,22 @@
+             <p class="lead">Write to either address.</p>
+ 
+             <div class="grid grid--2" style="margin-top: 1.75rem">
+-              <a class="card" href="mailto:mohamed.gaber@qut.edu.au" style="display: block">
++              <div class="card email-card">
+                 <span class="tag tag--green">Academic</span>
+-                <h3 style="margin-top: 0.85rem; font-size: 1rem">mohamed.gaber@qut.edu.au</h3>
+-                <p style="margin: 0">Queensland University of Technology</p>
+-              </a>
+-              <a class="card" href="mailto:mohamed.m.gaber@gmail.com" style="display: block">
++                <h3 style="margin-top: 0.85rem; font-size: 1rem">
++                  <a href="mailto:mohamed.gaber@qut.edu.au">mohamed.gaber@qut.edu.au</a>
++                </h3>
++                <p style="margin: 0 0 1rem">Queensland University of Technology</p>
++                <button class="copy-btn" type="button" data-copy="mohamed.gaber@qut.edu.au">Copy email</button>
++              </div>
++              <div class="card email-card">
+                 <span class="tag">Company &amp; advisory</span>
+-                <h3 style="margin-top: 0.85rem; font-size: 1rem">mohamed.m.gaber@gmail.com</h3>
+-                <p style="margin: 0">Gaber Infinity Labs Ltd</p>
+-              </a>
++                <h3 style="margin-top: 0.85rem; font-size: 1rem">
++                  <a href="mailto:mohamed.m.gaber@gmail.com">mohamed.m.gaber@gmail.com</a>
++                </h3>
++                <p style="margin: 0 0 1rem">Gaber Infinity Labs Ltd</p>
++                <button class="copy-btn" type="button" data-copy="mohamed.m.gaber@gmail.com">Copy email</button>
++              </div>
+             </div>
+ 
+             <div class="rows" style="margin-top: 2rem">
+@@ -230,6 +236,7 @@
+           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
+           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
+           <span>Last updated: December 2026</span>
++          <a class="back-to-top" href="#top">Back to top &uarr;</a>
+         </div>
+       </div>
+     </footer>
+diff --git a/index.html b/index.html
+index 60b7acb..9a27523 100644
+--- a/index.html
++++ b/index.html
+@@ -31,7 +31,7 @@
+     />
+     <link rel="stylesheet" href="styles.css" />
+   </head>
+-  <body>
++  <body id="top">
+     <a class="skip-link" href="#main-content">Skip to content</a>
+     <header class="site-header">
+       <div class="container header-inner">
+@@ -369,6 +369,7 @@
+           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
+           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
+           <span>Last updated: December 2026</span>
++          <a class="back-to-top" href="#top">Back to top &uarr;</a>
+         </div>
+       </div>
+     </footer>
+diff --git a/research.html b/research.html
+index be8ca79..0a1cda1 100644
+--- a/research.html
++++ b/research.html
+@@ -31,7 +31,7 @@
+     />
+     <link rel="stylesheet" href="styles.css" />
+   </head>
+-  <body>
++  <body id="top">
+     <a class="skip-link" href="#main-content">Skip to content</a>
+     <header class="site-header">
+       <div class="container header-inner">
+@@ -424,6 +424,7 @@
+           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
+           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
+           <span>Last updated: December 2026</span>
++          <a class="back-to-top" href="#top">Back to top &uarr;</a>
+         </div>
+       </div>
+     </footer>
+diff --git a/script.js b/script.js
+index 2856a09..97ae7d0 100644
+--- a/script.js
++++ b/script.js
+@@ -112,6 +112,66 @@
+     });
+   }
+ 
++  /* Tell screen reader users when a link opens in a new tab */
++  document.querySelectorAll('a[target="_blank"]').forEach(function (link) {
++    var note = document.createElement("span");
++    note.className = "sr-only";
++    note.textContent = " (opens in a new tab)";
++    link.appendChild(note);
++  });
++
++  /* Copy email buttons */
++  var copyButtons = document.querySelectorAll(".copy-btn[data-copy]");
++
++  function legacyCopy(text) {
++    var field = document.createElement("textarea");
++    field.value = text;
++    field.setAttribute("readonly", "");
++    field.style.position = "fixed";
++    field.style.opacity = "0";
++    document.body.appendChild(field);
++    field.select();
++    var ok = false;
++    try {
++      ok = document.execCommand("copy");
++    } catch (err) {
++      ok = false;
++    }
++    document.body.removeChild(field);
++    return ok;
++  }
++
++  copyButtons.forEach(function (button) {
++    var label = button.textContent;
++    var timer = null;
++
++    function showResult(ok) {
++      button.textContent = ok ? "Copied" : "Copy failed";
++      button.classList.toggle("is-copied", ok);
++      window.clearTimeout(timer);
++      timer = window.setTimeout(function () {
++        button.textContent = label;
++        button.classList.remove("is-copied");
++      }, 2000);
++    }
++
++    button.addEventListener("click", function () {
++      var text = button.getAttribute("data-copy");
++      if (navigator.clipboard && window.isSecureContext) {
++        navigator.clipboard.writeText(text).then(
++          function () {
++            showResult(true);
++          },
++          function () {
++            showResult(legacyCopy(text));
++          }
++        );
++      } else {
++        showResult(legacyCopy(text));
++      }
++    });
++  });
++
+   /* Footer year */
+   var year = document.getElementById("year");
+   if (year) year.textContent = String(new Date().getFullYear());
+diff --git a/styles.css b/styles.css
+index d58f5f3..cd917a0 100644
+--- a/styles.css
++++ b/styles.css
+@@ -1245,6 +1245,73 @@ section[id] {
+   color: rgba(255, 255, 255, 0.42);
+ }
+ 
++.back-to-top {
++  color: rgba(255, 255, 255, 0.72);
++  font-weight: 500;
++  transition: color 0.2s ease;
++}
++
++.back-to-top:hover {
++  color: #fff;
++}
++
++/* Screen reader only text */
++
++.sr-only {
++  position: absolute;
++  width: 1px;
++  height: 1px;
++  padding: 0;
++  margin: -1px;
++  overflow: hidden;
++  clip: rect(0, 0, 0, 0);
++  clip-path: inset(50%);
++  white-space: nowrap;
++  border: 0;
++}
++
++/* Copy email button */
++
++.copy-btn {
++  display: inline-flex;
++  align-items: center;
++  padding: 0.45rem 0.9rem;
++  border-radius: 999px;
++  border: 1px solid var(--line-strong);
++  background: transparent;
++  font-family: var(--font-body);
++  font-size: 0.82rem;
++  font-weight: 500;
++  color: var(--ink-soft);
++  cursor: pointer;
++  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
++}
++
++.copy-btn:hover {
++  background: var(--ink);
++  border-color: var(--ink);
++  color: #fff;
++}
++
++.copy-btn.is-copied {
++  background: var(--accent-2);
++  border-color: var(--accent-2);
++  color: #fff;
++}
++
++.email-card:hover {
++  transform: none;
++  box-shadow: var(--shadow-sm);
++}
++
++.email-card h3 a {
++  overflow-wrap: anywhere;
++}
++
++.email-card h3 a:hover {
++  text-decoration: underline;
++}
++
+ /* ---------- Reveal ---------- */
+ 
+ .reveal {
+diff --git a/teaching.html b/teaching.html
+index 6be1746..1ed3f78 100644
+--- a/teaching.html
++++ b/teaching.html
+@@ -31,7 +31,7 @@
+     />
+     <link rel="stylesheet" href="styles.css" />
+   </head>
+-  <body>
++  <body id="top">
+     <a class="skip-link" href="#main-content">Skip to content</a>
+     <header class="site-header">
+       <div class="container header-inner">
+@@ -309,6 +309,7 @@
+           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
+           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
+           <span>Last updated: December 2026</span>
++          <a class="back-to-top" href="#top">Back to top &uarr;</a>
+         </div>
+       </div>
+     </footer>
