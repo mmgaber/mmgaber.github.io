@@ -174,7 +174,7 @@
 
   /* Rolling news ticker: slide one item up at a time and loop */
   var ticker = document.querySelector("[data-news-ticker]");
-  if (ticker && !reduceMotion) {
+  if (ticker) {
     var newsBox = ticker.closest(".news");
     var viewport = ticker.parentElement;
     var originals = Array.prototype.slice.call(ticker.children);
@@ -190,13 +190,23 @@
       var items = Array.prototype.slice.call(ticker.children);
       var active = 0;
       var paused = false;
+      var manualPause = false;
       var sliding = false;
+      var pauseBtn = newsBox.querySelector("[data-news-pause]");
 
       newsBox.classList.add("is-ticking");
       items[0].classList.add("is-active");
 
+      if (pauseBtn) {
+        pauseBtn.addEventListener("click", function () {
+          manualPause = !manualPause;
+          pauseBtn.textContent = manualPause ? "Play" : "Pause";
+          pauseBtn.setAttribute("aria-label", manualPause ? "Resume news ticker" : "Pause news ticker");
+        });
+      }
+
       function advance() {
-        if (paused || sliding || document.hidden) return;
+        if (paused || manualPause || sliding || document.hidden) return;
         sliding = true;
 
         var prev = items[active];
