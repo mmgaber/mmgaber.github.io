@@ -31,7 +31,7 @@
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
@@ -76,16 +76,22 @@
             <p class="lead">Write to either address.</p>
 
             <div class="grid grid--2" style="margin-top: 1.75rem">
-              <a class="card" href="mailto:mohamed.gaber@qut.edu.au" style="display: block">
+              <div class="card email-card">
                 <span class="tag tag--green">Academic</span>
-                <h3 style="margin-top: 0.85rem; font-size: 1rem">mohamed.gaber@qut.edu.au</h3>
-                <p style="margin: 0">Queensland University of Technology</p>
-              </a>
-              <a class="card" href="mailto:mohamed.m.gaber@gmail.com" style="display: block">
+                <h3 style="margin-top: 0.85rem; font-size: 1rem">
+                  <a href="mailto:mohamed.gaber@qut.edu.au">mohamed.gaber@qut.edu.au</a>
+                </h3>
+                <p style="margin: 0 0 1rem">Queensland University of Technology</p>
+                <button class="copy-btn" type="button" data-copy="mohamed.gaber@qut.edu.au">Copy email</button>
+              </div>
+              <div class="card email-card">
                 <span class="tag">Company &amp; advisory</span>
-                <h3 style="margin-top: 0.85rem; font-size: 1rem">mohamed.m.gaber@gmail.com</h3>
-                <p style="margin: 0">Gaber Infinity Labs Ltd</p>
-              </a>
+                <h3 style="margin-top: 0.85rem; font-size: 1rem">
+                  <a href="mailto:mohamed.m.gaber@gmail.com">mohamed.m.gaber@gmail.com</a>
+                </h3>
+                <p style="margin: 0 0 1rem">Gaber Infinity Labs Ltd</p>
+                <button class="copy-btn" type="button" data-copy="mohamed.m.gaber@gmail.com">Copy email</button>
+              </div>
             </div>
 
             <div class="rows" style="margin-top: 2rem">
@@ -230,6 +236,7 @@
           <span>© <span id="year">2026</span> Mohamed Medhat Gaber</span>
           <span>Built with plain HTML and CSS, hosted on GitHub Pages.</span>
           <span>Last updated: December 2026</span>
+          <a class="back-to-top" href="#top">Back to top &uarr;</a>
         </div>
       </div>
     </footer>

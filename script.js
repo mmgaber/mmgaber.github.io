@@ -112,6 +112,66 @@
     });
   }
 
+  /* Tell screen reader users when a link opens in a new tab */
+  document.querySelectorAll('a[target="_blank"]').forEach(function (link) {
+    var note = document.createElement("span");
+    note.className = "sr-only";
+    note.textContent = " (opens in a new tab)";
+    link.appendChild(note);
+  });
+
+  /* Copy email buttons */
+  var copyButtons = document.querySelectorAll(".copy-btn[data-copy]");
+
+  function legacyCopy(text) {
+    var field = document.createElement("textarea");
+    field.value = text;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.appendChild(field);
+    field.select();
+    var ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (err) {
+      ok = false;
+    }
+    document.body.removeChild(field);
+    return ok;
+  }
+
+  copyButtons.forEach(function (button) {
+    var label = button.textContent;
+    var timer = null;
+
+    function showResult(ok) {
+      button.textContent = ok ? "Copied" : "Copy failed";
+      button.classList.toggle("is-copied", ok);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(function () {
+        button.textContent = label;
+        button.classList.remove("is-copied");
+      }, 2000);
+    }
+
+    button.addEventListener("click", function () {
+      var text = button.getAttribute("data-copy");
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(
+          function () {
+            showResult(true);
+          },
+          function () {
+            showResult(legacyCopy(text));
+          }
+        );
+      } else {
+        showResult(legacyCopy(text));
+      }
+    });
+  });
+
   /* Footer year */
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
