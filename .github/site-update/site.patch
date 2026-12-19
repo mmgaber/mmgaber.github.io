@@ -1,0 +1,61 @@
+diff --git a/about.html b/about.html
+index 73177cf..e0dc815 100644
+--- a/about.html
++++ b/about.html
+@@ -102,7 +102,7 @@
+             <p>
+               His research covers data stream mining, machine learning, big data and the Internet of Things.
+               It has produced over 250 papers, three monographs and eight edited volumes, with more than
+-              14,005 citations and an h-index of 50.
++              14,020 citations and an h-index of 50.
+             </p>
+           </div>
+ 
+diff --git a/awards.html b/awards.html
+index ce2d862..bcbf4e1 100644
+--- a/awards.html
++++ b/awards.html
+@@ -144,7 +144,7 @@
+             <div class="card card--plain" style="margin-top: 1.5rem">
+               <h4>Research impact</h4>
+               <p style="margin-bottom: 0">
+-                14,005+ citations, h-index 50, g-index 114 and an i-10 index of 149. More than 250 papers,
++                14,020+ citations, h-index 50, g-index 114 and an i-10 index of 149. More than 250 papers,
+                 three monographs and eight edited volumes.
+               </p>
+             </div>
+ diff --git a/index.html b/index.html
+index 7240dc6..8ec5785 100644
+--- a/index.html
++++ b/index.html
+@@ -145,7 +145,7 @@
+               <span class="stat-label">Published papers across journals, conferences and books</span>
+             </div>
+             <div class="stat">
+-              <span class="stat-value" data-count="14005">14,005</span>
++              <span class="stat-value" data-count="14020">14,020</span>
+               <span class="stat-label">Citations to date, with an h-index of 50</span>
+             </div>
+             <div class="stat">
+@@ -272,7 +272,7 @@
+                 </div>
+                 <div>
+                   <span class="row-key">h-index 50</span>
+-                  <span class="row-val">14,005+ citations and 149 papers with 10 or more citations</span>
++                  <span class="row-val">14,020+ citations and 149 papers with 10 or more citations</span>
+                 </div>
+               </div>
+             </div>
+ diff --git a/research.html b/research.html
+index c98d5ec..c214d5f 100644
+--- a/research.html
++++ b/research.html
+@@ -77,7 +77,7 @@
+         <div class="container">
+           <div class="stats">
+             <div class="stat">
+-              <span class="stat-value" data-count="14005">14,005</span>
++              <span class="stat-value" data-count="14020">14,020</span>
+               <span class="stat-label">Citations from over 250 publications</span>
+             </div>
+             <div class="stat">
