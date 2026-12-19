@@ -1157,6 +1157,19 @@ section[id] {
   color: var(--ink);
 }
 
+.pub-body h3 a {
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.pub-body h3 a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
 .pub-meta {
   font-size: 0.87rem;
   color: var(--muted);
