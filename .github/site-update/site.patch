@@ -1,7 +1,0 @@
-diff --git a/index.html b/index.html
-index 93c5a6b..5e84687 100644
---- a/index.html
-+++ b/index.html
-@@ -281 +281 @@
--                <p>I launched pocket data mining. My 2014 book <em>Pocket Data Mining: Big Data on Small Devices</em> put big data mining on smartphones and small devices. ACM Computing Reviews called the book "pioneering work". This line grew from my early resource-aware stream mining in mobile and sensor systems.</p>
-+                <p>I launched pocket data mining: mining big data on smartphones and small devices. My book <em>Pocket Data Mining: Big Data on Small Devices</em> (Springer, 2014), with F. Stahl and J. Gomes, puts the idea together, and ACM Computing Reviews called it "pioneering work". This line grew from my resource-aware stream mining with P. S. Yu (<em>New Generation Computing</em>, 2006) and my 2005 work on on-board mining of data streams in sensor networks. In 2011 and 2012, I presented pocket data mining at the Predictive Analytics Innovation Summit in London and to the Operations Research Society's Special Interest Group in Criminal Justice in Birmingham, including a smartphone approach to real-time analysis of evidence in crime investigations. In January 2011, <em>Communications of the ACM</em> and <em>E&amp;T</em> magazine covered the work, including its use for crime scene investigation.</p>
