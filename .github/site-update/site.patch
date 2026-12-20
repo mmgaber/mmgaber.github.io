@@ -1,0 +1,7 @@
+diff --git a/index.html b/index.html
+index 3b7b75e..93c5a6b 100644
+--- a/index.html
++++ b/index.html
+@@ -277 +277 @@
+-                <p>I was Principal Investigator 2 in the EU Horizon 2020 network that put IoT to work in smart water networks. My IEEE IoT Magazine paper shows how data intelligence and decentralisation make water systems more resilient.</p>
++                <p>I bring IoT data mining to water networks. I was Principal Investigator 2 on <em>Internet of Things for Smart Water Innovative Networks</em>, an EU Horizon 2020 Marie Skłodowska-Curie Innovative Training Networks project (€761,644, 2018–2021). Dr Haitham Mahmoud, whom I co-supervised, wrote his 2022 thesis on cyber-physical attack detection in IoT-enabled water distribution systems, with a data intelligence and decentralised approach. Our paper in <em>IEEE Internet of Things Magazine</em> (2024) sets out data-intelligence and decentralisation methods to make IoT water systems more resilient.</p>
