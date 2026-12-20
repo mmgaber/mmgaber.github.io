@@ -1,7 +1,0 @@
-diff --git a/index.html b/index.html
-index 5f5a4ed..cd34340 100644
---- a/index.html
-+++ b/index.html
-@@ -269 +269 @@
--                <p>I wrote the book on big data for small devices. <em>Pocket Data Mining</em> and <em>Astronomy and Big Data</em> show how to mine big data on small machines. I edited <em>Large Scale and Big Data</em> and designed Birmingham City University's MSc in Big Data Analytics.</p>
-+                <p>I mine big data on small machines. My book <em>Pocket Data Mining: Big Data on Small Devices</em> (Springer, 2014) shows how to mine big data on small mobile devices such as tablets and smartphones, and ACM Computing Reviews called it "pioneering work". My book <em>Astronomy and Big Data: A Data Clustering Approach to Identifying Uncertain Galaxy Morphology</em> (Springer, 2014) clusters astronomical data to find galaxies with uncertain morphology. I co-edited <em>Large Scale and Big Data: Processing and Management</em> (CRC Press, 2014) with S. Sakr, and I edited <em>Scientific Data Mining and Knowledge Discovery</em> (Springer, 2009). I was founding Programme Leader and module designer of the MSc in Data Science at Robert Gordon University, and as Centre Lead at Birmingham City University I coordinated the foundation of its MSc in Big Data Analytics (2017–2019). ScholarGPS ranks me in the world's top 1% for big data.</p>
