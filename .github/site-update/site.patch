@@ -1,7 +1,0 @@
-diff --git a/index.html b/index.html
-index 1a79f64..7b54755 100644
---- a/index.html
-+++ b/index.html
-@@ -245 +245 @@
--                <p>I helped define the field. My 2005 ACM SIGMOD Record review is the second most cited paper in the journal since 2005. ScholarGPS ranks me in the world's top 1% for data streams.</p>
-+                <p>I helped define the field. As a research intern at the IBM T. J. Watson Research Centre in 2005, I developed resource-aware adaptive stream mining with P. S. Yu. This work led to journal papers in <em>New Generation Computing</em> and the <em>International Journal of Information Technology &amp; Decision Making</em>. As an ARC Australian Postdoctoral Fellow at Monash University (2008–2010), I was the named fellow on an A$324,000 ARC Discovery project on adaptive data stream processing in distributed systems using real-time context. Only 120 early-career researchers nationwide won this fellowship in my award year. My 2005 ACM SIGMOD Record review is the second most cited paper in the journal since 2005. ScholarGPS ranks me in the world's top 1% for data streams.</p>
