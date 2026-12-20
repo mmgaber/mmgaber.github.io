@@ -18,3 +18,4 @@ jobs:
           git add -A
           git commit -m "Strengthen medical imaging AI statement [skip ci]"
           git push
+# trigger
