@@ -829,6 +829,70 @@ section[id] {
   color: #fff;
 }
 
+/* Focus areas */
+
+.focus-head {
+  max-width: 72ch;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.focus-head .lead {
+  margin-bottom: 1.5rem;
+}
+
+.focus-explorer {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.focus-chip {
+  font-family: var(--font-body);
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.focus-chip:hover {
+  border-color: var(--ink);
+}
+
+.focus-chip.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.focus-panels {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.focus-panel {
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.focus-panel[hidden] {
+  display: none;
+}
+
+.focus-panel h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.45rem;
+}
+
+.focus-panel p {
+  margin: 0;
+  max-width: 86ch;
+}
+
+.focus-panel p em {
+  font-style: italic;
+}
+
 .tag {
   display: inline-flex;
   align-items: center;

@@ -247,6 +247,47 @@
     }
   }
 
+  /* Focus areas: switch the description panel with the chip buttons */
+  var explorer = document.querySelector("[data-focus]");
+  if (explorer) {
+    var focusChips = Array.prototype.slice.call(explorer.querySelectorAll('[role="tab"]'));
+    var focusPanels = Array.prototype.slice.call(explorer.querySelectorAll('[role="tabpanel"]'));
+
+    function selectFocus(index, moveFocus) {
+      focusChips.forEach(function (chip, i) {
+        var on = i === index;
+        chip.classList.toggle("is-active", on);
+        chip.setAttribute("aria-selected", String(on));
+        chip.tabIndex = on ? 0 : -1;
+      });
+      focusPanels.forEach(function (panel, i) {
+        var on = i === index;
+        panel.classList.toggle("is-active", on);
+        panel.hidden = !on;
+      });
+      if (moveFocus) focusChips[index].focus();
+    }
+
+    focusChips.forEach(function (chip, i) {
+      chip.addEventListener("click", function () {
+        selectFocus(i, false);
+      });
+      chip.addEventListener("keydown", function (event) {
+        var next = null;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (i + 1) % focusChips.length;
+        else if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (i - 1 + focusChips.length) % focusChips.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = focusChips.length - 1;
+        if (next !== null) {
+          event.preventDefault();
+          selectFocus(next, true);
+        }
+      });
+    });
+
+    selectFocus(0, false);
+  }
+
   /* Footer year */
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());

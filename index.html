@@ -210,9 +210,9 @@
       </section>
 
       <!-- Focus -->
-      <section class="section--tight">
-        <div class="container split">
-          <div class="reveal">
+      <section class="section--tight" id="focus">
+        <div class="container">
+          <div class="focus-head reveal">
             <span class="eyebrow">Focus areas</span>
             <h2>From data streams to medical images</h2>
             <p class="lead">
@@ -224,18 +224,62 @@
               <a class="btn btn--ghost" href="research.html">See selected publications</a>
             </div>
           </div>
-          <div class="reveal">
-            <div class="chips">
-              <span class="chip chip--solid">Data stream mining</span>
-              <span class="chip">Medical imaging AI</span>
-              <span class="chip">Internet of Things</span>
-              <span class="chip">Federated learning</span>
-              <span class="chip">Random forests</span>
-              <span class="chip">Activity recognition</span>
-              <span class="chip">Big data analytics</span>
-              <span class="chip">AI for compliance</span>
-              <span class="chip">Smart water systems</span>
-              <span class="chip">Pocket data mining</span>
+
+          <div class="focus-explorer reveal" data-focus>
+            <div class="chips" role="tablist" aria-label="Focus areas">
+              <button class="chip focus-chip is-active" type="button" role="tab" id="focus-tab-1" aria-selected="true" aria-controls="focus-panel-1">Data stream mining</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-2" aria-selected="false" aria-controls="focus-panel-2">Medical imaging AI</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-3" aria-selected="false" aria-controls="focus-panel-3">Internet of Things</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-4" aria-selected="false" aria-controls="focus-panel-4">Federated learning</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-5" aria-selected="false" aria-controls="focus-panel-5">Random forests</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-6" aria-selected="false" aria-controls="focus-panel-6">Activity recognition</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-7" aria-selected="false" aria-controls="focus-panel-7">Big data analytics</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-8" aria-selected="false" aria-controls="focus-panel-8">AI for compliance</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-9" aria-selected="false" aria-controls="focus-panel-9">Smart water systems</button>
+              <button class="chip focus-chip" type="button" role="tab" id="focus-tab-10" aria-selected="false" aria-controls="focus-panel-10">Pocket data mining</button>
+            </div>
+
+            <div class="focus-panels">
+              <article class="focus-panel is-active" role="tabpanel" id="focus-panel-1" aria-labelledby="focus-tab-1">
+                <h3>Data stream mining</h3>
+                <p>I helped define the field. My 2005 ACM SIGMOD Record review is the second most cited paper in the journal since 2005. ScholarGPS ranks me in the world's top 1% for data streams.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-2" aria-labelledby="focus-tab-2">
+                <h3>Medical imaging AI</h3>
+                <p>I built class-decomposition methods (DeTraC, 4S-DT, CLOG-CD) and uncertainty methods (MCUa, AUQantO) for chest X-ray, breast histology and colorectal cancer images. The DeTraC COVID-19 paper ranks as the most cited paper in Applied Intelligence. My histopathology survey was a top downloaded article in 2023.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-3" aria-labelledby="focus-tab-3">
+                <h3>Internet of Things</h3>
+                <p>I move data mining onto sensors and small devices. My WIREs review maps IoT data mining from applications to systems. MicroNets shrinks deep ensembles to run on IoT devices. Funded projects put this work into smart water and energy demand response.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-4" aria-labelledby="focus-tab-4">
+                <h3>Federated learning</h3>
+                <p>I edited two Springer volumes on federated learning systems (2021 and 2025). FedNets trains ensembles of pruned networks on edge devices and keeps private data on the device.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-5" aria-labelledby="focus-tab-5">
+                <h3>Random forests</h3>
+                <p>I make random forests smaller, faster and explainable. D2TS and my fine-grained forests cut size while keeping accuracy. CHIRPS opens the black box and shows why a forest made its decision. ScholarGPS ranks me in the world's top 1% for random forests.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-6" aria-labelledby="focus-tab-6">
+                <h3>Activity recognition</h3>
+                <p>I turned activity recognition into a streaming problem. StreamAR learns incrementally from evolving sensor data. My ACM Computing Surveys review maps the field. ScholarGPS ranks me in the world's top 2% for activity recognition. My student Zahraa Abdallah won the Mollie Holman Doctoral Medal for this work.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-7" aria-labelledby="focus-tab-7">
+                <h3>Big data analytics</h3>
+                <p>I wrote the book on big data for small devices. <em>Pocket Data Mining</em> and <em>Astronomy and Big Data</em> show how to mine big data on small machines. I edited <em>Large Scale and Big Data</em> and designed Birmingham City University's MSc in Big Data Analytics.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-8" aria-labelledby="focus-tab-8">
+                <h3>AI for compliance</h3>
+                <p>I bring AI to building regulation. In the €5M EU Horizon ACCORD project, I develop language-model and graph methods that check designs against construction rules automatically. My team released the CODE-ACCORD corpus and the SNOWTEC method to make compliance checks scale.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-9" aria-labelledby="focus-tab-9">
+                <h3>Smart water systems</h3>
+                <p>I was Principal Investigator 2 in the EU Horizon 2020 network that put IoT to work in smart water networks. My IEEE IoT Magazine paper shows how data intelligence and decentralisation make water systems more resilient.</p>
+              </article>
+              <article class="focus-panel" role="tabpanel" id="focus-panel-10" aria-labelledby="focus-tab-10">
+                <h3>Pocket data mining</h3>
+                <p>I launched pocket data mining. My 2014 book <em>Pocket Data Mining: Big Data on Small Devices</em> put big data mining on smartphones and small devices. ACM Computing Reviews called the book "pioneering work". This line grew from my early resource-aware stream mining in mobile and sensor systems.</p>
+              </article>
             </div>
           </div>
         </div>
