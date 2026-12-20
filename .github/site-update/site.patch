@@ -1,0 +1,7 @@
+diff --git a/index.html b/index.html
+index 1334b36..9813a2f 100644
+--- a/index.html
++++ b/index.html
+@@ -257 +257 @@
+-                <p>I edited two Springer volumes on federated learning systems (2021 and 2025). FedNets trains ensembles of pruned networks on edge devices and keeps private data on the device.</p>
++                <p>My focus is federated learning on edge devices. Federated learning trains one shared model across many devices, and private data stays on each device. I co-edited two volumes in Springer's Studies in Computational Intelligence series on this field: <em>Federated Learning Systems: Towards Next-generation AI</em> (2021) and <em>Federated Learning Systems: Towards Privacy-Preserving Distributed AI</em> (2025), both with Muhammad Habib ur Rehman. FedNets (<em>IEEE Access</em>, 2023) trains ensembles of pruned deep neural networks on edge devices. Pruning cuts model size, so the ensembles fit on small devices. My PhD student Dr Besher Alhalabi, whom I co-supervised, wrote his 2023 thesis on ensembles of pruned deep neural networks for effective and privacy-preserved IoT applications. He is first author on FedNets and on MicroNets, which prunes deep ensembles to run on IoT devices.</p>
