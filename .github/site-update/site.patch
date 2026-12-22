@@ -1,0 +1,31 @@
+diff --git a/about.html b/about.html
+index c3b20b6..786187e 100644
+--- a/about.html
++++ b/about.html
+@@ -105 +105 @@
+-              14,030 citations and an h-index of 50.
++              14,042 citations and an h-index of 50.
+diff --git a/awards.html b/awards.html
+index 021d397..ea0336d 100644
+--- a/awards.html
++++ b/awards.html
+@@ -147 +147 @@
+-                14,030+ citations, h-index 50, g-index 114 and an i-10 index of 149. More than 250 papers,
++                14,042+ citations, h-index 50, g-index 114 and an i-10 index of 149. More than 250 papers,
+diff --git a/index.html b/index.html
+index ca02e02..b091272 100644
+--- a/index.html
++++ b/index.html
+@@ -148 +148 @@
+-              <span class="stat-value" data-count="14030">14,030</span>
++              <span class="stat-value" data-count="14042">14,042</span>
+@@ -319 +319 @@
+-                  <span class="row-val">14,030+ citations and 149 papers with 10 or more citations</span>
++                  <span class="row-val">14,042+ citations and 149 papers with 10 or more citations</span>
+diff --git a/research.html b/research.html
+index 6fe08ae..da937b0 100644
+--- a/research.html
++++ b/research.html
+@@ -80 +80 @@
+-              <span class="stat-value" data-count="14030">14,030</span>
++              <span class="stat-value" data-count="14042">14,042</span>
